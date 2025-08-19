@@ -21,3 +21,6 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Ignore Google Cloud service account credentials
+gcp-json-468117-9cba7bee6726.json
