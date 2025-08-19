@@ -1,0 +1,194 @@
+[2025-08-19T09:53:47.700+0000] {processor.py:157} INFO - Started process (PID=59) to work on /opt/airflow/dags/flow.py
+[2025-08-19T09:53:47.701+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T09:53:47.703+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:53:47.703+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T09:53:47.712+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:53:47.709+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/flow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flow.py", line 10, in <module>
+    from loading_path2 import loading_path
+ModuleNotFoundError: No module named 'loading_path2'
+[2025-08-19T09:53:47.713+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T09:53:47.749+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.055 seconds
+[2025-08-19T09:54:18.054+0000] {processor.py:157} INFO - Started process (PID=114) to work on /opt/airflow/dags/flow.py
+[2025-08-19T09:54:18.061+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T09:54:18.068+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:54:18.067+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T09:54:18.084+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:54:18.082+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/flow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flow.py", line 10, in <module>
+    from loading_path2 import loading_path
+ModuleNotFoundError: No module named 'loading_path2'
+[2025-08-19T09:54:18.084+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T09:54:18.154+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.117 seconds
+[2025-08-19T09:58:07.918+0000] {processor.py:157} INFO - Started process (PID=79) to work on /opt/airflow/dags/flow.py
+[2025-08-19T09:58:07.924+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T09:58:07.932+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:58:07.931+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T09:58:07.947+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:58:07.943+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/flow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flow.py", line 10, in <module>
+    from loading_path2 import loading_path
+ModuleNotFoundError: No module named 'loading_path2'
+[2025-08-19T09:58:07.948+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T09:58:07.999+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.092 seconds
+[2025-08-19T09:58:38.232+0000] {processor.py:157} INFO - Started process (PID=134) to work on /opt/airflow/dags/flow.py
+[2025-08-19T09:58:38.236+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T09:58:38.242+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:58:38.241+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T09:58:38.253+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:58:38.251+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/flow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flow.py", line 10, in <module>
+    from loading_path2 import loading_path
+ModuleNotFoundError: No module named 'loading_path2'
+[2025-08-19T09:58:38.254+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T09:58:38.289+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.067 seconds
+[2025-08-19T09:59:08.471+0000] {processor.py:157} INFO - Started process (PID=189) to work on /opt/airflow/dags/flow.py
+[2025-08-19T09:59:08.472+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T09:59:08.477+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:59:08.477+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T09:59:08.484+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:59:08.482+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/flow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flow.py", line 10, in <module>
+    from loading_path2 import loading_path
+ModuleNotFoundError: No module named 'loading_path2'
+[2025-08-19T09:59:08.484+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T09:59:08.523+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.060 seconds
+[2025-08-19T09:59:39.106+0000] {processor.py:157} INFO - Started process (PID=244) to work on /opt/airflow/dags/flow.py
+[2025-08-19T09:59:39.108+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T09:59:39.114+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:59:39.113+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T09:59:39.120+0000] {logging_mixin.py:151} INFO - [2025-08-19T09:59:39.119+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/flow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flow.py", line 10, in <module>
+    from loading_path2 import loading_path
+ModuleNotFoundError: No module named 'loading_path2'
+[2025-08-19T09:59:39.121+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T09:59:39.154+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.054 seconds
+[2025-08-19T10:00:09.597+0000] {processor.py:157} INFO - Started process (PID=299) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:00:09.600+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:00:09.606+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:00:09.605+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:00:09.613+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:00:09.612+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/flow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flow.py", line 10, in <module>
+    from loading_path2 import loading_path
+ModuleNotFoundError: No module named 'loading_path2'
+[2025-08-19T10:00:09.614+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:00:09.649+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.057 seconds
+[2025-08-19T10:00:40.204+0000] {processor.py:157} INFO - Started process (PID=354) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:00:40.207+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:00:40.211+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:00:40.211+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:00:40.217+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:00:40.215+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/flow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flow.py", line 10, in <module>
+    from loading_path2 import loading_path
+ModuleNotFoundError: No module named 'loading_path2'
+[2025-08-19T10:00:40.217+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:00:40.252+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.054 seconds
+[2025-08-19T10:01:10.670+0000] {processor.py:157} INFO - Started process (PID=409) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:01:10.671+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:01:10.674+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:01:10.673+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:01:10.681+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:01:10.679+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/flow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flow.py", line 10, in <module>
+    from loading_path2 import loading_path
+ModuleNotFoundError: No module named 'loading_path2'
+[2025-08-19T10:01:10.681+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:01:10.708+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.043 seconds
+[2025-08-19T10:01:41.197+0000] {processor.py:157} INFO - Started process (PID=464) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:01:41.200+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:01:41.206+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:01:41.206+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:01:41.215+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:01:41.213+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/flow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/flow.py", line 10, in <module>
+    from loading_path2 import loading_path
+ModuleNotFoundError: No module named 'loading_path2'
+[2025-08-19T10:01:41.216+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:01:41.264+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.074 seconds
+[2025-08-19T10:03:07.237+0000] {processor.py:157} INFO - Started process (PID=88) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:03:07.239+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:03:07.246+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:07.245+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:03:07.302+0000] {processor.py:839} INFO - DAG(s) dict_keys(['thirdflow']) retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:03:07.772+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:07.771+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-08-19T10:03:07.793+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:07.793+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-08-19T10:03:07.804+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:07.804+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-08-19T10:03:07.808+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:07.807+0000] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:thirdflow' as access control is unset.
+[2025-08-19T10:03:07.808+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:07.808+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-19T10:03:07.832+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:07.832+0000] {dag.py:2937} INFO - Creating ORM DAG for thirdflow
+[2025-08-19T10:03:07.833+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:07.833+0000] {dag.py:3696} INFO - Setting next_dagrun for thirdflow to None, run_after=None
+[2025-08-19T10:03:07.866+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.638 seconds
+[2025-08-19T10:03:38.639+0000] {processor.py:157} INFO - Started process (PID=143) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:03:38.646+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:03:38.650+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:38.649+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:03:38.661+0000] {processor.py:839} INFO - DAG(s) dict_keys(['thirdflow']) retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:03:38.703+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:38.703+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-19T10:03:38.724+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:03:38.724+0000] {dag.py:3696} INFO - Setting next_dagrun for thirdflow to None, run_after=None
+[2025-08-19T10:03:38.757+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.124 seconds
+[2025-08-19T10:04:09.111+0000] {processor.py:157} INFO - Started process (PID=199) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:04:09.120+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:04:09.124+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:04:09.123+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:04:09.134+0000] {processor.py:839} INFO - DAG(s) dict_keys(['thirdflow']) retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:04:09.170+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:04:09.169+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-19T10:04:09.192+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:04:09.192+0000] {dag.py:3696} INFO - Setting next_dagrun for thirdflow to None, run_after=None
+[2025-08-19T10:04:09.219+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.112 seconds
+[2025-08-19T10:04:39.256+0000] {processor.py:157} INFO - Started process (PID=254) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:04:39.258+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:04:39.262+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:04:39.262+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:04:39.271+0000] {processor.py:839} INFO - DAG(s) dict_keys(['thirdflow']) retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:04:39.301+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:04:39.301+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-19T10:04:39.317+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:04:39.317+0000] {dag.py:3696} INFO - Setting next_dagrun for thirdflow to None, run_after=None
+[2025-08-19T10:04:39.345+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.094 seconds
+[2025-08-19T10:05:09.425+0000] {processor.py:157} INFO - Started process (PID=309) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:05:09.427+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:05:09.431+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:05:09.430+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:05:09.442+0000] {processor.py:839} INFO - DAG(s) dict_keys(['thirdflow']) retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:05:09.470+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:05:09.470+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-19T10:05:09.485+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:05:09.485+0000] {dag.py:3696} INFO - Setting next_dagrun for thirdflow to None, run_after=None
+[2025-08-19T10:05:09.510+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.091 seconds
+[2025-08-19T10:05:39.854+0000] {processor.py:157} INFO - Started process (PID=364) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:05:39.856+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:05:39.861+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:05:39.860+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:05:39.872+0000] {processor.py:839} INFO - DAG(s) dict_keys(['thirdflow']) retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:05:39.906+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:05:39.906+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-19T10:05:39.927+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:05:39.927+0000] {dag.py:3696} INFO - Setting next_dagrun for thirdflow to None, run_after=None
+[2025-08-19T10:05:39.957+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.108 seconds
+[2025-08-19T10:06:10.072+0000] {processor.py:157} INFO - Started process (PID=419) to work on /opt/airflow/dags/flow.py
+[2025-08-19T10:06:10.081+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/flow.py for tasks to queue
+[2025-08-19T10:06:10.084+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:06:10.084+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/flow.py
+[2025-08-19T10:06:10.094+0000] {processor.py:839} INFO - DAG(s) dict_keys(['thirdflow']) retrieved from /opt/airflow/dags/flow.py
+[2025-08-19T10:06:10.129+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:06:10.128+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-19T10:06:10.149+0000] {logging_mixin.py:151} INFO - [2025-08-19T10:06:10.148+0000] {dag.py:3696} INFO - Setting next_dagrun for thirdflow to None, run_after=None
+[2025-08-19T10:06:10.176+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/flow.py took 0.112 seconds

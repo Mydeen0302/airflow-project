@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:13
+    environment:
+    POSTGRES_USER: airflow
+    POSTGRES_PASSWORD: airflow
+    POSTGRES_DB: airflow
+
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - my-app-network
+
+
+  backend: 
+    image: backend:latest
+    depends_on:
+      - postgres
+    networks:
+      - my-app-network
+
+  frontend:
+    image: frontend:latest
+    ports:
+      - "3000:3000"
+    networks:
+      - my-app-network
+
+  trigger:
+    image: trigger:latest
+    depends_on:
+      - backend  
+    networks:
+      - my-app-network
+
+  airflow:
+    image: apache/airflow:2.7.1
+    ports:
+      - "8080:8080"
+    networks:
+      - my-app-network
+
+volumes:
+  pgdata:
+
+networks:
+  my-app-network:
+    external: true
