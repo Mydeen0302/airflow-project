@@ -299,3 +299,7 @@ services:
 
 volumes:
   postgres-db-volume:
+networks:
+  default:
+    external:
+      name: my-shared-network

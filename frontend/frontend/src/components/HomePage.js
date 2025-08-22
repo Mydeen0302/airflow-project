@@ -19,7 +19,7 @@ function HomePage() {
     setUserId(id);
     setIsLoading(false);
 
-    fetch('http://backend:5000/protected', {
+    fetch('/protected', {
       headers: {
         'Content-Type': 'application/json',
         Authorization: 'Bearer ' + token,
@@ -48,7 +48,7 @@ function HomePage() {
     if (!user_id) return;
 
     const token = localStorage.getItem('token');
-    fetch(`http://backend:5000/history?user_id=${user_id}`, {
+    fetch(`/history?user_id=${user_id}`, {
       method: 'GET',
       headers: {
         Authorization: 'Bearer ' + token,
@@ -89,7 +89,7 @@ function HomePage() {
     formdata.append('user_id', user_id);
 
     try {
-      const response = await fetch('http://backend:5000/upload', {
+      const response = await fetch('/upload', {
         method: 'POST',
         headers: {
           Authorization: 'Bearer ' + token,
@@ -106,7 +106,7 @@ function HomePage() {
       const data = await response.json();
       alert(data.message);
 
-      const historyResponse = await fetch(`http://backend:5000/history?user_id=${user_id}`, {
+      const historyResponse = await fetch(`/history?user_id=${user_id}`, {
         method: 'GET',
         headers: {
           Authorization: 'Bearer ' + token,

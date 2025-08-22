@@ -6,4 +6,4 @@ COPY trigger.py .
 
 RUN pip install --no-cache-dir requests
 
-CMD ["python", "trigger.py"]
+CMD ["python3", "trigger.py"]

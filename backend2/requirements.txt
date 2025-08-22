@@ -1,8 +1,9 @@
 Flask
+requests
 Flask-Cors
 Flask-SQLAlchemy
-psycopg2-binary
-requests
 Werkzeug
-Flask-JWT-Extended
+flask-jwt-extended
 google-cloud-storage
+psycopg2-binary
+

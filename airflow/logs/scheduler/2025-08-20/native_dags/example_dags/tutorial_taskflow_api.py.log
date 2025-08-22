@@ -1,0 +1,231 @@
+[2025-08-20T15:57:44.935+0000] {processor.py:157} INFO - Started process (PID=113) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:57:44.938+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T15:57:44.944+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:57:44.943+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:57:44.961+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:57:45.011+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:57:45.011+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T15:57:45.044+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:57:45.044+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T15:57:45.075+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.149 seconds
+[2025-08-20T15:58:15.222+0000] {processor.py:157} INFO - Started process (PID=175) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:58:15.225+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T15:58:15.229+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:58:15.228+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:58:15.239+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:58:15.274+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:58:15.274+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T15:58:15.296+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:58:15.296+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T15:58:15.325+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.109 seconds
+[2025-08-20T15:58:45.626+0000] {processor.py:157} INFO - Started process (PID=230) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:58:45.628+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T15:58:45.631+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:58:45.630+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:58:45.640+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:58:45.672+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:58:45.672+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T15:58:45.690+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:58:45.690+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T15:58:45.716+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.095 seconds
+[2025-08-20T15:59:15.850+0000] {processor.py:157} INFO - Started process (PID=285) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:59:15.852+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T15:59:15.855+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:59:15.855+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:59:15.865+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:59:15.898+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:59:15.898+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T15:59:15.919+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:59:15.919+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T15:59:15.944+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.102 seconds
+[2025-08-20T15:59:46.229+0000] {processor.py:157} INFO - Started process (PID=340) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:59:46.231+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T15:59:46.235+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:59:46.234+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:59:46.246+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T15:59:46.276+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:59:46.276+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T15:59:46.294+0000] {logging_mixin.py:151} INFO - [2025-08-20T15:59:46.294+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T15:59:46.326+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.102 seconds
+[2025-08-20T16:00:16.807+0000] {processor.py:157} INFO - Started process (PID=395) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:00:16.809+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:00:16.814+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:00:16.813+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:00:16.828+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:00:16.890+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:00:16.890+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:00:16.912+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:00:16.912+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:00:16.948+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.148 seconds
+[2025-08-20T16:00:48.390+0000] {processor.py:157} INFO - Started process (PID=450) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:00:48.392+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:00:48.396+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:00:48.396+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:00:48.406+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:00:48.439+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:00:48.439+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:00:48.460+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:00:48.460+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:00:48.489+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.107 seconds
+[2025-08-20T16:01:18.940+0000] {processor.py:157} INFO - Started process (PID=505) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:01:18.942+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:01:18.947+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:01:18.946+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:01:18.958+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:01:18.990+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:01:18.990+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:01:19.007+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:01:19.007+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:01:19.034+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.099 seconds
+[2025-08-20T16:01:49.210+0000] {processor.py:157} INFO - Started process (PID=560) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:01:49.212+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:01:49.216+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:01:49.215+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:01:49.226+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:01:49.256+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:01:49.256+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:01:49.273+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:01:49.273+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:01:49.299+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.095 seconds
+[2025-08-20T16:02:20.081+0000] {processor.py:157} INFO - Started process (PID=615) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:02:20.083+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:02:20.087+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:02:20.086+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:02:20.095+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:02:20.128+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:02:20.127+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:02:20.151+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:02:20.150+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:02:20.200+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.123 seconds
+[2025-08-20T16:02:50.265+0000] {processor.py:157} INFO - Started process (PID=670) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:02:50.266+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:02:50.269+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:02:50.268+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:02:50.278+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:02:50.307+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:02:50.306+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:02:50.320+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:02:50.320+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:02:50.347+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.087 seconds
+[2025-08-20T16:03:20.657+0000] {processor.py:157} INFO - Started process (PID=725) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:03:20.658+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:03:20.662+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:03:20.661+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:03:20.670+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:03:20.708+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:03:20.707+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:03:20.726+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:03:20.725+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:03:20.766+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.114 seconds
+[2025-08-20T16:11:38.351+0000] {processor.py:157} INFO - Started process (PID=97) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:11:38.353+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:11:38.355+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:11:38.355+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:11:38.364+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:11:38.385+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:11:38.384+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:11:38.406+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:11:38.406+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:11:38.437+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.091 seconds
+[2025-08-20T16:12:09.380+0000] {processor.py:157} INFO - Started process (PID=159) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:12:09.381+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:12:09.384+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:12:09.384+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:12:09.392+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:12:09.417+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:12:09.417+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:12:09.429+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:12:09.429+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:12:09.453+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.077 seconds
+[2025-08-20T16:12:39.962+0000] {processor.py:157} INFO - Started process (PID=214) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:12:39.964+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:12:39.969+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:12:39.969+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:12:39.986+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:12:40.042+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:12:40.041+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:12:40.061+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:12:40.061+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:12:40.091+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.138 seconds
+[2025-08-20T16:13:11.079+0000] {processor.py:157} INFO - Started process (PID=274) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:13:11.085+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:13:11.090+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:13:11.089+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:13:11.102+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:13:11.138+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:13:11.138+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:13:11.157+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:13:11.157+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:13:11.208+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.135 seconds
+[2025-08-20T16:13:41.708+0000] {processor.py:157} INFO - Started process (PID=328) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:13:41.710+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:13:41.713+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:13:41.712+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:13:41.722+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:13:41.755+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:13:41.755+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:13:41.773+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:13:41.773+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:13:41.800+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.100 seconds
+[2025-08-20T16:14:12.582+0000] {processor.py:157} INFO - Started process (PID=383) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:14:12.584+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:14:12.588+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:14:12.588+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:14:12.595+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:14:12.621+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:14:12.621+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:14:12.636+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:14:12.636+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:14:12.660+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.082 seconds
+[2025-08-20T16:14:43.400+0000] {processor.py:157} INFO - Started process (PID=439) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:14:43.401+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:14:43.405+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:14:43.404+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:14:43.416+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:14:43.453+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:14:43.453+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:14:43.476+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:14:43.476+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:14:43.509+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.116 seconds
+[2025-08-20T16:15:13.585+0000] {processor.py:157} INFO - Started process (PID=494) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:15:13.587+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:15:13.590+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:15:13.590+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:15:13.598+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:15:13.641+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:15:13.640+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:15:13.668+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:15:13.667+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:15:13.720+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.142 seconds
+[2025-08-20T16:15:44.644+0000] {processor.py:157} INFO - Started process (PID=550) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:15:44.653+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:15:44.658+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:15:44.658+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:15:44.669+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:15:44.702+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:15:44.702+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:15:44.716+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:15:44.716+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:15:44.743+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.106 seconds
+[2025-08-20T16:16:14.909+0000] {processor.py:157} INFO - Started process (PID=606) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:16:14.911+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:16:14.915+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:16:14.915+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:16:14.924+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:16:14.952+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:16:14.951+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:16:14.966+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:16:14.966+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:16:14.998+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.094 seconds
+[2025-08-20T16:16:45.362+0000] {processor.py:157} INFO - Started process (PID=661) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:16:45.370+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:16:45.374+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:16:45.374+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:16:45.381+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:16:45.407+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:16:45.406+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:16:45.422+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:16:45.422+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:16:45.447+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.090 seconds
+[2025-08-20T16:17:15.933+0000] {processor.py:157} INFO - Started process (PID=724) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:17:15.935+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:17:15.939+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:17:15.939+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:17:15.947+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:17:15.977+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:17:15.977+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:17:15.993+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:17:15.993+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:17:16.021+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.095 seconds
+[2025-08-20T16:17:46.577+0000] {processor.py:157} INFO - Started process (PID=779) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:17:46.580+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:17:46.584+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:17:46.584+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:17:46.591+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:17:46.619+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:17:46.619+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:17:46.633+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:17:46.632+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:17:46.655+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.081 seconds
+[2025-08-20T16:18:16.915+0000] {processor.py:157} INFO - Started process (PID=834) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:18:16.924+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:18:16.928+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:18:16.928+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:18:16.939+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:18:16.976+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:18:16.975+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:18:16.996+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:18:16.996+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:18:17.034+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.125 seconds
+[2025-08-20T16:18:47.179+0000] {processor.py:157} INFO - Started process (PID=890) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:18:47.187+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:18:47.190+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:18:47.190+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:18:47.198+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:18:47.228+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:18:47.228+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:18:47.243+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:18:47.243+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:18:47.277+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.102 seconds
+[2025-08-20T16:19:17.454+0000] {processor.py:157} INFO - Started process (PID=945) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:19:17.462+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:19:17.466+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:19:17.465+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:19:17.474+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:19:17.497+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:19:17.497+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:19:17.515+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:19:17.515+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:19:17.535+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.084 seconds
+[2025-08-20T16:19:47.748+0000] {processor.py:157} INFO - Started process (PID=1000) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:19:47.757+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:19:47.761+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:19:47.761+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:19:47.769+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:19:47.802+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:19:47.802+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:19:47.822+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:19:47.821+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:19:47.854+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.112 seconds
+[2025-08-20T16:20:18.768+0000] {processor.py:157} INFO - Started process (PID=1055) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:20:18.770+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:20:18.775+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:20:18.774+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:20:18.783+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:20:18.814+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:20:18.814+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:20:18.831+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:20:18.831+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:20:18.858+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.094 seconds
+[2025-08-20T16:20:49.377+0000] {processor.py:157} INFO - Started process (PID=1110) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:20:49.380+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:20:49.386+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:20:49.386+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:20:49.397+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:20:49.429+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:20:49.429+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:20:49.447+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:20:49.447+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:20:49.478+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.107 seconds
+[2025-08-20T16:21:19.937+0000] {processor.py:157} INFO - Started process (PID=1165) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:21:19.945+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:21:19.948+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:21:19.948+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:21:19.959+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:21:19.990+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:21:19.990+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:21:20.008+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:21:20.007+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:21:20.035+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.103 seconds
+[2025-08-20T16:21:50.318+0000] {processor.py:157} INFO - Started process (PID=1220) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:21:50.326+0000] {processor.py:829} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2025-08-20T16:21:50.330+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:21:50.329+0000] {dagbag.py:539} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:21:50.338+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tutorial_taskflow_api']) retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2025-08-20T16:21:50.376+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:21:50.376+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-08-20T16:21:50.395+0000] {logging_mixin.py:151} INFO - [2025-08-20T16:21:50.395+0000] {dag.py:3696} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2025-08-20T16:21:50.423+0000] {processor.py:179} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.113 seconds

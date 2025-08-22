@@ -2,7 +2,7 @@ import time
 import requests
 from requests.auth import HTTPBasicAuth
 
-AIRFLOW_API_BASE = "http://airflow:8080/api/v1"
+AIRFLOW_API_BASE = "http://airflow-airflow-webserver-1:8080/api/v1"
 DAG_ID = "thirdflow"
 FLASK_TODO_URL = "http://backend:5000/todo"
 USERNAME = "airflow"
@@ -30,6 +30,8 @@ def trigger_dag():
         print(response.status_code,response.text)
         if response.status_code != 200:
             print(f"Failed to trigger DAG: {response.status_code} - {response.text}")
+        else:
+            print(f"DAG {DAG_ID} triggered successfully!")
     except Exception as e:
         print(f"Error triggering DAG: {e}")
 

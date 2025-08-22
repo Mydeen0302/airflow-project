@@ -6,7 +6,7 @@ from google.cloud import storage
 import requests
 from ..models import DatasetEntry
 from ..extensions import db
-os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "/home/mydeen0302/Projects/flask+react/gcp-json-468117-9cba7bee6726.json"
+os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "gcp-creds.json"
 
 upload_bp = Blueprint('upload', __name__)
 
@@ -39,11 +39,9 @@ def upload_file():
         db.session.add(new_dataset_entry)
         db.session.commit()
         doc_id = new_dataset_entry.doc_id
-
-        url = "http://localhost:5000/toairflow"
-        load = {'doc_id': doc_id}
-        response = requests.post(url, json=load)
-
+        # url = "http://localhost:5000/toairflow"
+        # load = {'doc_id': doc_id}
+        # response = requests.post(url, json=load)
         return jsonify({'message': 'File uploaded successfully'}), 201
     except Exception as e:
         return jsonify({'error': str(e)}), 500
