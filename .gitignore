@@ -1,2 +1,5 @@
 gcp-json-468117-9cba7bee6726.json
 airflow/logs/
+airflow/airflow-webserver.pid
+*.json:Zone.Identifier
+*.csv:Zone.Identifier
